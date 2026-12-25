@@ -2,7 +2,7 @@
 
 CS-181L ICT Lab Project, Fall 2026 – BSCYFS 1-A, Air University, Islamabad
 
-**Live website:** https://ShazaibJaved.github.io/tech-store/
+**Live website:** https://shazaibjaved.github.io/techstore/
 
 ## Group Members
 | Name | Reg No | Role |

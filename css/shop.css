@@ -14,3 +14,12 @@
 .badge { background: #f4b400; color: black; border-radius: 10px; padding: 2px 9px; font-weight: bold; }
 .grey { background: #7f8c8d; }
 .remove { background: #c0392b; padding: 2px 8px; }
+
+/* Responsive mobile layout (Task 4 testing fix) */
+@media (max-width: 768px) {
+  header { flex-wrap: wrap; gap: 8px; padding: 10px 14px; }
+  header h1 { font-size: 18px; }
+  .layout { flex-direction: column; padding: 12px; gap: 14px; }
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; width: 100%; }
+  .cart { position: static; width: 100%; box-sizing: border-box; }
+}
